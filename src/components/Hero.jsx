@@ -58,7 +58,7 @@ function Hero() {
 
   <div className="hero-circle">
     <img
-      src="/MyImage.png"
+       src={`${import.meta.env.BASE_URL}MyImage.png`}
       alt="Vishal Mahor"
       className="hero-portrait"
     />
